@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/unmango/enclave/compare/v0.1.0...v0.1.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#38](https://github.com/unmango/enclave/issues/38)) ([628181c](https://github.com/unmango/enclave/commit/628181c4f8649c4b085648f5676f65b85334b6b5))
+
 ## [0.1.0](https://github.com/unmango/enclave/compare/v0.0.1...v0.1.0) (2026-09-25)
 
 
